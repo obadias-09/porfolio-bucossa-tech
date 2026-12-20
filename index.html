@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Bucossa Tech</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+ <div class="w bar">
+  <a class="logo" href="#top" aria-label="Bucossa Tech, accueil"><i></i>Bucossa Tech</a>
+  <svg class="flag" role="img" aria-label="Drapeau de la République démocratique du Congo" viewBox="0 0 300 200"><rect width="300" height="200" fill="#00a1de"/><line x1="-30" y1="220" x2="330" y2="-20" stroke="#f7d618" stroke-width="56"/><line x1="-30" y1="220" x2="330" y2="-20" stroke="#ce1021" stroke-width="34"/><polygon fill="#f7d618" points="55,22 61.29,41.34 81.63,41.35 65.18,53.31 71.46,72.65 55,60.7 38.54,72.65 44.82,53.31 28.37,41.35 48.71,41.34"/></svg>
+  <nav id="nav" aria-label="Navigation principale">
+   <a href="#recherche">Recherche</a><a href="#projets">Projets</a><a href="#equipe">Équipe</a><a href="#actus">Actualités</a><a href="#evenements">Événements</a><a href="#apropos">À propos</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="ico sp" id="sbtn" aria-label="Rechercher" aria-expanded="false">⌕</button>
+  <button class="ico" id="theme" aria-label="Basculer entre mode clair et sombre">◐</button>
+  <button class="ico" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+ </div>
+ <div id="sbar"><div class="w"><input id="q" type="search" placeholder="Rechercher un projet, un article, un événement…" aria-label="Rechercher dans le site"><div id="sinfo" aria-live="polite"></div></div></div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="bgs" aria-hidden="true"><div class="sl on" style="background-image:url(assets/images/hero-1.jpg)"></div><div class="sl" style="background-image:url(assets/images/hero-2.jpg)"></div><div class="ov"></div></div>
+ <canvas id="cv" aria-hidden="true"></canvas>
+ <div class="w">
+  <h1>La tech qui sert <span>nos communautés</span></h1>
+  <p class="lead">Bucossa Tech réunit des développeurs, des designers et des entrepreneurs pour concevoir des outils numériques utiles, et former ceux qui les feront grandir.</p>
+  <div class="cta"><a class="btn p" href="#projets">Découvrir nos projets</a><a class="btn" href="#contact">Rejoindre Bucossa Tech</a></div>
+ </div>
+</section>
+
+<section id="recherche">
+ <div class="w">
+  <h2 style="margin-bottom:20px">Ce que nous faisons</h2>
+  <p class="lead" style="margin-bottom:48px">Six domaines pour transformer une idée en un outil utile, avec les personnes qui s’en serviront.</p>
+  <div class="dom">
+   <article data-s><img src="assets/images/domaine-ia.jpg" alt="Cerveau lumineux orné du mot AI, porté par deux mains ouvertes" loading="lazy" style="object-position:50% 30%"><h3>Intelligence artificielle</h3><p>Des modèles et des assistants adaptés aux langues et aux besoins locaux.</p></article>
+   <article data-s><img src="assets/images/domaine-web-mobile.jpg" alt="Affiche Bucossa Tech : Chaque grande idée mérite une grande app, développement web et mobile" class="ct" loading="lazy"><h3>Web et mobile</h3><p>Des applications rapides, accessibles même avec une connexion limitée.</p></article>
+   <article data-s><img src="assets/images/domaine-education.jpg" alt="Élèves en uniforme avec des ordinateurs et deux enseignantes devant des écrans affichant l’IA" loading="lazy" style="object-position:50% 40%"><h3>Éducation numérique</h3><p>Des ateliers et des parcours pour apprendre à coder, du premier jour à l’emploi.</p></article>
+   <article data-s><img src="assets/images/domaine-entrepreneuriat.jpg" alt="Une femme au travail sur un ordinateur portable, entourée d’écrans de données holographiques" loading="lazy" style="object-position:50% 32%"><h3>Entrepreneuriat tech</h3><p>Un accompagnement des idées jusqu’aux premiers clients.</p></article>
+   <article data-s><img src="assets/images/domaine-communaute.jpg" alt="Une équipe réunie autour d’une table devant un écran de graphiques" loading="lazy" style="object-position:50% 38%"><h3>Communauté</h3><p>Des rencontres, du mentorat et des projets menés en équipe.</p></article>
+   <article data-s><img src="assets/images/domaine-innovation.jpg" alt="Trois chercheurs en blouse blanche autour de composants électroniques" loading="lazy" style="object-position:50% 50%"><h3>Innovation locale</h3><p>Des solutions pensées avec les personnes qui vivent le problème.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="projets">
+ <div class="w">
+  <h2>Projets à la une</h2>
+  <div class="filters" role="group" aria-label="Filtrer les projets">
+   <button data-f="all" aria-pressed="true">Tous</button><button data-f="ia" aria-pressed="false">IA</button><button data-f="web" aria-pressed="false">Web et mobile</button><button data-f="edu" aria-pressed="false">Éducation</button><button data-f="com" aria-pressed="false">Communauté</button>
+  </div>
+  <p class="filter-status" id="filter-status" aria-live="polite"></p>
+  <div class="proj">
+   <article class="card" data-c="ia" data-s><div class="img p1" role="img" aria-label="Motif rayé vert"></div><h3>Assistant multilingue</h3><div class="tags"><span>IA</span><span>Langues</span></div><p>Un assistant qui répond aux questions pratiques dans les langues locales.</p><a class="m" href="#contact">En savoir plus</a></article>
+   <article class="card" data-c="web" data-s><div class="img p2" role="img" aria-label="Cercles vert et noir"></div><h3>Marché en ligne</h3><div class="tags"><span>Web</span><span>Paiement mobile</span></div><p>Une boutique légère qui permet aux petits commerçants de vendre en ligne.</p><a class="m" href="#contact">En savoir plus</a></article>
+   <article class="card" data-c="edu" data-s><div class="img p3" role="img" aria-label="Bandes de couleur"></div><h3>Code Academy</h3><div class="tags"><span>Éducation</span><span>Jeunes</span></div><p>Douze semaines pour apprendre à construire un vrai produit, avec un mentor.</p><a class="m" href="#contact">En savoir plus</a></article>
+   <article class="card" data-c="com" data-s><div class="img p4" role="img" aria-label="Cercles concentriques"></div><h3>Atelier du dimanche</h3><div class="tags"><span>Communauté</span><span>Ouvert à tous</span></div><p>Chaque dimanche de 11 h à 13 h, on se retrouve pour construire, réparer et partager.</p><a class="m" href="#contact">En savoir plus</a></article>
+   <article class="card" data-c="web" data-s><div class="img p5" role="img" aria-label="Dégradé conique"></div><h3>Carte des services</h3><div class="tags"><span>Mobile</span><span>Données ouvertes</span></div><p>Une application qui recense écoles, cliniques et services publics proches.</p><a class="m" href="#contact">En savoir plus</a></article>
+   <article class="card" data-c="ia" data-s><div class="img p6" role="img" aria-label="Diagonale vert et gris"></div><h3>Lecteur de documents</h3><div class="tags"><span>IA</span><span>Accessibilité</span></div><p>La reconnaissance de texte au service des formulaires et des documents officiels.</p><a class="m" href="#contact">En savoir plus</a></article>
+  </div>
+ </div>
+</section>
+
+<section id="actus">
+ <div class="w">
+  <h2>Actualités</h2>
+  <div class="news">
+   <article data-s><div><time datetime="2026-12-10">10 décembre 2026</time><div class="cat">Projets</div></div><div><h3>Notre assistant multilingue passe en test public</h3><p>Les premiers utilisateurs peuvent désormais l’essayer et nous envoyer leurs retours.</p></div></article>
+   <article data-s><div><time datetime="2026-11-24">24 novembre 2026</time><div class="cat">Éducation</div></div><div><h3>Une nouvelle promotion de Code Academy démarre</h3><p>Trente participants rejoignent le programme pour douze semaines de pratique.</p></div></article>
+   <article data-s><div><time datetime="2026-11-05">5 novembre 2026</time><div class="cat">Partenariats</div></div><div><h3>Trois nouveaux partenaires nous rejoignent</h3><p>Ensemble, nous ouvrirons des espaces d’apprentissage dans de nouveaux quartiers.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="equipe">
+ <div class="w">
+  <h2>L’équipe</h2>
+ </div>
+ <div class="tm" role="group" aria-label="Membres de l’équipe">
+  <div class="tk">
+   <div class="set">
+   <article class="tc"><div class="av" aria-hidden="true">A</div><h3>[Nom du membre]</h3><p>Direction</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">B</div><h3>[Nom du membre]</h3><p>Ingénierie</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">C</div><h3>[Nom du membre]</h3><p>Design produit</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">D</div><h3>[Nom du membre]</h3><p>Formation</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">E</div><h3>[Nom du membre]</h3><p>Communauté</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">F</div><h3>[Nom du membre]</h3><p>Développement web</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">G</div><h3>[Nom du membre]</h3><p>Développement mobile</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">H</div><h3>[Nom du membre]</h3><p>Intelligence artificielle</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">I</div><h3>[Nom du membre]</h3><p>Données</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">J</div><h3>[Nom du membre]</h3><p>Partenariats</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">K</div><h3>[Nom du membre]</h3><p>Communication</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">L</div><h3>[Nom du membre]</h3><p>Événements</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">M</div><h3>[Nom du membre]</h3><p>Mentorat</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">N</div><h3>[Nom du membre]</h3><p>Support technique</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">O</div><h3>[Nom du membre]</h3><p>Finances</p><a href="#contact">Réseaux</a></article>
+   <article class="tc"><div class="av" aria-hidden="true">P</div><h3>[Nom du membre]</h3><p>Recrutement</p><a href="#contact">Réseaux</a></article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="evenements">
+ <div class="w">
+  <h2>Événements à venir</h2>
+  <div class="ev">
+   <article data-s><div class="d">17<small>janvier 2027</small></div><div><h3>Atelier du dimanche : premier site web</h3><p>[Lieu à préciser], 11 h à 13 h</p></div><a class="btn" href="#contact">S’inscrire</a></article>
+   <article data-s><div class="d">06<small>février 2027</small></div><div><h3>Rencontre des entrepreneurs tech</h3><p>[Lieu à préciser], 17 h à 20 h</p></div><a class="btn" href="#contact">S’inscrire</a></article>
+   <article data-s><div class="d">20<small>mars 2027</small></div><div><h3>Hackathon Bucossa Tech</h3><p>[Lieu à préciser], 48 heures</p></div><a class="btn" href="#contact">S’inscrire</a></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="w">
+  <h2>En chiffres</h2>
+  <div class="stats">
+   <div><b data-n="250">0</b><span>membres</span></div>
+   <div><b data-n="40">0</b><span>projets réalisés</span></div>
+   <div><b data-n="18">0</b><span>partenaires</span></div>
+   <div><b data-n="60">0</b><span>événements organisés</span></div>
+  </div>
+  <p class="lead" style="margin-top:32px">Chiffres d’exemple, à remplacer par les vôtres.</p>
+ </div>
+</section>
+
+<section id="apropos">
+ <div class="w two">
+  <div><h2>À propos</h2></div>
+  <div>
+   <p class="lead">Bucossa Tech est née d’une idée simple : la technologie devient utile quand elle est construite avec les gens qui s’en servent.</p>
+   <p style="margin-top:20px">Nous formons, nous accompagnons et nous construisons. Notre communauté est ouverte aux débutants comme aux professionnels. [Ajoutez ici votre mission, votre histoire et votre date de création.]</p>
+   <div class="part" style="margin-top:40px"><div>[Partenaire]</div><div>[Partenaire]</div><div>[Partenaire]</div><div>[Partenaire]</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="w two">
+  <div>
+   <h2>Écrivez-nous</h2>
+   <form id="fc" novalidate>
+    <div><label for="n">Nom</label><input id="n" autocomplete="name"><div class="err" id="en"></div></div>
+    <div><label for="e">E-mail</label><input id="e" type="email" autocomplete="email"><div class="err" id="ee"></div></div>
+    <div><label for="m">Message</label><textarea id="m"></textarea><div class="err" id="em"></div></div>
+    <button class="btn p" type="submit">Envoyer le message</button>
+    <div class="ok" id="okc" role="status"></div>
+   </form>
+  </div>
+  <div>
+   <h2>Newsletter</h2>
+   <p class="lead" style="margin-bottom:24px">Une lettre par mois : projets, événements et opportunités.</p>
+   <form id="fn" novalidate>
+    <div><label for="ne">Votre e-mail</label><input id="ne" type="email" autocomplete="email"><div class="err" id="ene"></div></div>
+    <button class="btn" type="submit">S’abonner</button>
+    <div class="ok" id="okn" role="status"></div>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="w">
+  <div class="big">Bucossa Tech</div>
+  <div class="cols">
+   <div><h3>Explorer</h3><a href="#projets">Projets</a><a href="#equipe">Équipe</a><a href="#actus">Actualités</a><a href="#evenements">Événements</a></div>
+   <div><h3>Contact</h3><a href="#contact">[EMAIL]</a><a href="#contact">[TÉLÉPHONE]</a><a href="#contact">[ADRESSE]</a></div>
+   <div><h3>Suivez-nous</h3><a href="#top">[LinkedIn]</a><a href="#top">[X]</a><a href="#top">[Instagram]</a><a href="#top">[GitHub]</a></div>
+   <div><h3>Informations</h3><a href="#top">Mentions légales</a><a href="#top">Confidentialité</a></div>
+  </div>
+  <small>© 2026 Bucossa Tech</small>
+ </div>
+</footer>
+<button class="ico" id="up" aria-label="Retour en haut">↑</button>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
